@@ -51,7 +51,7 @@
         document.getElementById('title').textContent = config.title;
         document.getElementById('subtitle').textContent = config.subtitle;
         document.getElementById('byline').textContent = config.byline;
-        document.getElementById('credits').textContent = config.footer;
+        document.getElementById('credits').innerHTML = config.footer;
         document.title = config.title + ' | Storymap';
         document.querySelector('.start-link').href = '#' + config.chapters[0].id;
 
