@@ -10,7 +10,7 @@ var config = {
     title: 'Can You Bike There?',
     subtitle: 'Are the cities and parks in Seattle well-connected by accessible bike infrastructure?',
     byline: 'By Paxton White · GEOG 458',
-    footer: 'Data: Seattle Department of Transportation (existing bike facilities, Bike+ Network, multi-use trails, bicycle racks); City of Seattle (business licenses, park boundaries, neighborhood boundaries). Analysis in QGIS; distances in US survey feet. Photos by SDOT. See <a href="https://github.com/krayklen/geog458-labs/tree/main/final-project">README</a> for more information.',
+    footer: 'Data: Seattle Department of Transportation (existing bike facilities, Bike+ Network, multi-use trails, bicycle racks); City of Seattle (business licenses, park boundaries, neighborhood boundaries). Analysis in QGIS; distances in US survey feet. Photos by SDOT. See <a href="https://github.com/krayklen/can-you-bike-there/blob/main/README.md">README</a> for more information.',
     // Chapters control the camera, visible layers, and optional charts.
     chapters: [
         {
