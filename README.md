@@ -1,7 +1,3 @@
-Paxton White
-Gunwha Oh
-GEOG 458
-12/10/2026
 # Final Project Report
 ## Introduction
 “Can You Bike There?” was created with the purpose of finding new locations across the city which have safe and accessible bike infrastructure with the goal of getting people to explore Seattle in a more active way. The target audience was people who want to bike more, but aren’t sure about the safest ways to do it. That’s why “Can You Bike There?” labels the businesses around Seattle and their proximity to a safe bike path with a place to lock their bike up too.
